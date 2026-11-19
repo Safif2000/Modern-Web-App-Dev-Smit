@@ -332,8 +332,6 @@
 
 // ---->chapter 5 ends here math expression<----
 
-
-
 // ---->chapter 6-9 starts here math expression<----
 
 // q1
@@ -419,9 +417,7 @@
 // document.write("<tr><td></td><td><b>" + grandTotal + "</b></td><td><b>" + totalObtained + "</b></td><td><b>" + overallPercentage + "%</b></td></tr>");
 // document.write("</table>");
 
-
 // <----chapter 6-9 ends here math expression--->
-
 
 // <----chapter 9-11 starts here user input and conditional statement---->
 
@@ -431,7 +427,6 @@
 //  if (x === "karachi") {
 //      console.log("Welcome to city of lights");
 //  }
-
 
 // q2
 
@@ -445,15 +440,14 @@
 //    alert("Good Morning Ma'am.");
 // }
 
-
 // q3
 //  var signalColor = prompt("Enter traffic signal color (red/yellow/green):");
 // if(signalColor === "red") {
-//     console.log("Must Stop"); 
+//     console.log("Must Stop");
 // } else if(signalColor === "yellow") {
-//     console.log("Ready to Move"); 
+//     console.log("Ready to Move");
 // } else if(signalColor === "green") {
-//     console.log("Move Now"); 
+//     console.log("Move Now");
 // }
 
 // q4
@@ -480,7 +474,6 @@
 //   alert("given condition for variable b is true");
 // }
 
-
 //part c
 
 // var c = 12;
@@ -506,7 +499,6 @@
 //   alert("The cost equals");
 // }
 
-
 //part e
 
 // if (true) {
@@ -516,13 +508,11 @@
 //   alert("False");
 // }
 
-
 //part f
 
 // if ("car" < "cat") {
 //   alert("car is smaller than cat");
 // }
-
 
 //q6
 
@@ -530,13 +520,13 @@
 // var subject2 = +prompt("Enter marks obtained in Subject 2:");
 // var subject3 = +prompt("Enter marks obtained in Subject 3:");
 
-// var totalMarks = 300; 
+// var totalMarks = 300;
 // var obtainedMarks = subject1 + subject2 + subject3;
 // var percentage = (obtainedMarks / totalMarks) * 100;
 
 // if (percentage >= 80) {
 //     alert("Grade: A-one\nRemarks: Excellent");
-// }  
+// }
 // if (percentage >= 70 && percentage < 80) {
 //     alert("Grade: A\nRemarks: Good");
 // }
@@ -547,21 +537,19 @@
 //     alert("Grade: Fail\nRemarks: Sorry");
 // }
 
-
 // q7
 
 // var secretNumber = 7;
-// var userGuess = +prompt("Guess the secret number (between 1 and 10):"); 
+// var userGuess = +prompt("Guess the secret number (between 1 and 10):");
 // if (userGuess === secretNumber) {
 //     alert("Bingo! Correct answer.");
-// }   
-// if (userGuess === secretNumber + 1 || userGuess === secretNumber - 1) {
+// } else if (userGuess === secretNumber + 1 || userGuess < secretNumber) {
 //     alert("Close enough to the correct answer.");
 // }
 
 // q8
 
-// var number = +prompt("Enter a number to check if it's divisible by 3:"); 
+// var number = +prompt("Enter a number to check if it's divisible by 3:");
 // if (number % 3 === 0) {
 //     alert("The number is divisible by 3.");
 // } else {
@@ -581,7 +569,7 @@
 
 // var temperature = +prompt("Enter the temperature:");
 // if (temperature > 40) {
-//     alert("It is too hot outside.");     
+//     alert("It is too hot outside.");
 // if (temperature > 30 && temperature <= 40) {
 //     alert("The Weather today is Normal.");
 // }
@@ -592,7 +580,6 @@
 //     alert("OMG! Today's weather is so Cool.");
 // }
 
-
 //q11
 
 // var firstNumber = +prompt("Enter the first number:");
@@ -600,7 +587,7 @@
 // var operation = prompt("Enter the operation (+, -, *, /, %):");
 // if (operation === "+") {
 //     alert("Result: " + (firstNumber + secondNumber));
-// }  
+// }
 
 // if (operation === "-") {
 //     alert("Result: " + (firstNumber - secondNumber));
@@ -613,11 +600,9 @@
 // }
 // if (operation === "%") {
 //     alert("Result: " + (firstNumber % secondNumber));
-// }   
-
+// }
 
 // chapter 9-11 ends here user input and conditional statement---->
-
 
 // <---chapter 12-13 starts here if...else & else if statement, testing set of conditions---->
 
@@ -627,7 +612,7 @@
 //     alert("The character is an uppercase letter.");
 // }  else if (char >= 'a' && char <= 'z') {
 //     alert("The character is a lowercase letter.");
-// }   
+// }
 // else if (char >= '0' && char <= '9') {
 //     alert("The character is a digit.");
 // } else {
@@ -637,7 +622,7 @@
 //q2
 
 // var num1 = +prompt("Enter the first integer:");
-// var num2 = +prompt("Enter the second integer:"); 
+// var num2 = +prompt("Enter the second integer:");
 // if (num1 > num2) {
 //     alert("The larger number is: " + num1);
 // } else if (num2 > num1) {
@@ -658,7 +643,7 @@
 
 //q4
 
-// var char = prompt("Enter a character:"); 
+// var char = prompt("Enter a character:");
 // if (char === 'a' || char === 'e' || char === 'i' || char === 'o' || char === 'u' || char === 'A' || char === 'E' || char === 'I' || char === 'O' || char === 'U') {
 //     alert("The character is a vowel.");
 // } else {
@@ -689,7 +674,6 @@
 // }
 // alert(greeting);
 
-
 //q7
 
 // var time = +prompt("Enter time in 24-hour format (e.g., 1900 for 7 PM):");
@@ -704,3 +688,139 @@
 // } else {
 //     alert("Invalid time entered.");
 // }
+
+// <---chapter 12-13 ends here ---->
+
+// <---chapter 14-16 starts here array---->
+
+// 1. Empty array using JS literal notation
+// var studentNamesLiteral = [];
+
+// 2. Empty array using JS object notation
+// var studentNamesObject = new Array();
+
+// 3. Declare and initialize a strings array
+// var fruits = ["Apple", "Mango", "Banana", "Orange"];
+
+// 4. Declare and initialize a numbers array
+// var numbers = [10, 20, 30, 40, 50];
+
+// 5. Declare and initialize a boolean array
+// var booleanArray = [true, false, true, false];
+
+// 6. Declare and initialize a mixed array
+// var mixedArray = ["Afif", 26, true, "Karachi"];
+
+// 7. Education qualifications in Pakistan & display in browser
+// var qualifications = ["SSC", "HSC", "BCS", "BS", "BCOM", "MS", "M. Phil.", "PhD"];
+
+// console.log("Qualifications:");
+// console.log("1) " + qualifications[0]);
+// console.log("2) " + qualifications[1]);
+// console.log("3) " + qualifications[2]);
+// console.log("4) " + qualifications[3]);
+// console.log("5) " + qualifications[4]);
+// console.log("6) " + qualifications[5]);
+// console.log("7) " + qualifications[6]);
+// console.log("8) " + qualifications[7]);
+
+//q9
+
+// var colors = ["Red", "Green", "Blue"];
+// console.log("Initial Colors Array:");
+// console.log(colors);
+
+// a. Add color to the beginning
+// var newColorStart = prompt("Enter a color to add to the beginning of the array:");
+// colors.unshift(newColorStart);
+// console.log("Updated Colors Array (after adding to the beginning):");
+// console.log(colors);
+
+// b. Add color to the end
+// var newColorEnd = prompt("Enter a color to add to the end of the array:");
+// colors.push(newColorEnd);
+// console.log("Updated Colors Array (after adding to the end):");
+// console.log(colors);
+
+// c. Add two more colors to the beginning
+// colors.unshift("Purple", "Orange");
+// console.log("Updated Colors Array (after adding two colors to the beginning):");
+// console.log(colors);
+
+// d. Delete the first color
+// colors.shift();
+// console.log("Updated Colors Array (after removing the first color):");
+// console.log(colors);
+
+// e. Delete the last color
+// colors.pop();
+// console.log("Updated Colors Array (after removing the last color):");
+// console.log(colors);
+
+// f. Add color at user-defined index
+// var addIndex = +prompt("At which index do you want to add a color?");
+// var colorName = prompt("Enter the color name you want to add:");
+// colors.splice(addIndex, 0, colorName);
+// console.log("Updated Colors Array (after adding color at index " + addIndex + "):");
+// console.log(colors);
+
+// g. Delete color(s) from user-defined index
+// var deleteIndex = +prompt("At which index do you want to delete color(s)?");
+// var deleteCount = +prompt("How many colors do you want to delete?");
+// colors.splice(deleteIndex, deleteCount);
+// console.log("Updated Colors Array (after deleting " + deleteCount + " color(s) from index " + deleteIndex + "):");
+// console.log(colors);
+
+//q10
+
+//q11
+
+// var cities = ["Karachi", "Lahore", "Islamabad", "Quetta", "Peshawar"];
+// var selectedCities = cities.slice(2, 4);
+// console.log("Selected Cities:");
+// console.log(selectedCities);
+
+//q13
+//     const devices = [];
+// devices.push("keyboard");
+// devices.push("mouse");
+// devices.push("printer");
+// devices.push("monitor");
+
+// console.log("Devices:");
+// console.log(devices.join(","));
+
+// console.log("Out:");
+// console.log(devices.shift());
+
+// console.log("Out:");
+// console.log(devices.shift());
+
+// console.log("Out:");
+// console.log(devices.shift());
+
+// console.log("Out:");
+// console.log(devices.shift());
+
+//q14
+
+// const devices = [];
+
+// devices.push("keyboard");
+// devices.push("mouse");
+// devices.push("printer");
+// devices.push("monitor");
+
+// console.log("Devices:" ,devices);
+
+// console.log("Out:");
+// console.log(devices.pop());
+
+// console.log("Out:");
+// console.log(devices.pop());
+
+// console.log("Out:");
+// console.log(devices.pop());
+
+// console.log("Out:");
+// console.log(devices.pop());
