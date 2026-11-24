@@ -712,6 +712,7 @@
 // var mixedArray = ["Afif", 26, true, "Karachi"];
 
 // 7. Education qualifications in Pakistan & display in browser
+
 // var qualifications = ["SSC", "HSC", "BCS", "BS", "BCOM", "MS", "M. Phil.", "PhD"];
 
 // console.log("Qualifications:");
@@ -723,6 +724,21 @@
 // console.log("6) " + qualifications[5]);
 // console.log("7) " + qualifications[6]);
 // console.log("8) " + qualifications[7]);
+
+
+   //q8
+
+// var student_name = ["Michael","John","Tony"]
+// var student_mark = [320,230,480]
+// var total_marks = 500;
+// var percentage1 = (student_mark[0] / total_marks) * 100;
+// var percentage2 = (student_mark[1] / total_marks) * 100;
+// var percentage3 = (student_mark[2] / total_marks) * 100;
+
+// console.log("Score of " + student_name[0] + " is " + student_mark[0] + ". Percentage: " + percentage1 + "%");
+// console.log("Score of " + student_name[1] + " is " + student_mark[1] + ". Percentage: " + percentage2 + "%");
+// console.log("Score of " + student_name[2] + " is " + student_mark[2] + ". Percentage: " + percentage3 + "%");
+
 
 //q9
 
@@ -772,6 +788,10 @@
 // console.log(colors);
 
 //q10
+// var studentScores= [320,230,480,120]
+// var sort_val =studentScores.sort();
+
+// console.log(sort_val)
 
 //q11
 
@@ -779,6 +799,13 @@
 // var selectedCities = cities.slice(2, 4);
 // console.log("Selected Cities:");
 // console.log(selectedCities);
+
+//q12
+
+// var arr = ["This", "is", "my", "cat"];
+// var joinedString = arr.join(" ");
+// console.log("Array as String:");
+// console.log(joinedString);
 
 //q13
 //     const devices = [];
@@ -824,3 +851,151 @@
 
 // console.log("Out:");
 // console.log(devices.pop());
+
+
+//q15
+
+// var manufacturers = ["Apple", "Samsung", "Motorola", "Nokia", "Sony", "Haier"];
+
+// console.log("<select>");
+// console.log("<option value='" + manufacturers[0] + "'>" + manufacturers[0] + "</option>");
+// console.log("<option value='" + manufacturers[1] + "'>" + manufacturers[1] + "</option>");
+// console.log("<option value='" + manufacturers[2] + "'>" + manufacturers[2] + "</option>");
+// console.log("<option value='" + manufacturers[3] + "'>" + manufacturers[3] + "</option>");
+// console.log("<option value='" + manufacturers[4] + "'>" + manufacturers[4] + "</option>");
+// console.log("<option value='" + manufacturers[5] + "'>" + manufacturers[5] + "</option>");
+// console.log("</select>");
+
+
+
+//chapter 14-16 ends here array---->
+
+
+
+// chapter 17-20 starts here array and loop---->
+
+//q1
+
+// var multi_Arr=[[]];
+// console.log(multi_Arr)
+
+//q2
+
+// var multi_Arr2= [[0,1,2,3],[1,0,1,2],[2,1,0,1]];
+
+// console.log(multi_Arr2)
+
+
+//q3
+
+// for (var i = 1; i <= 10; i++) {
+//     console.log(i);
+// }
+
+//q4
+
+// var tableNum = +prompt("Enter a number to show its multiplication table");
+// var tableLength = +prompt("Enter length multiplication table");
+
+// console.log("Multiplication table of " + tableNum);
+// console.log("Length " + tableLength);
+
+// for (var i = 1; i <= tableLength; i++) {
+//     console.log(tableNum + " x " + i + " = " + (tableNum * i));
+// }
+
+// q5
+
+// var fruits = ["apple", "banana", "mango", "orange", "strawberry"];   
+
+// for (var i = 0; i < fruits.length; i++) {
+//     console.log(fruits[i]);
+// }
+
+// console.log("Element at index 0 is " + fruits[0]);
+// console.log("Element at index 1 is " + fruits[1]);
+// console.log("Element at index 2 is " + fruits[2]);
+// console.log("Element at index 3 is " + fruits[3]);
+// console.log("Element at index 4 is " + fruits[4]);
+ 
+
+//q6
+
+// console.log("Counting:");
+// for (var i = 1; i <= 15; i++) {
+//     console.log(i);
+// }
+
+// console.log("Reverse Counting:");
+// for (var i = 10; i >= 1; i--) {
+//     console.log(i);
+// }    
+
+
+// console.log("Even:");
+// for (var i = 0; i <= 20; i += 2) {
+//     console.log(i);
+// }
+
+// console.log("Odd:");
+// for (var i = 1; i <= 19; i += 2) {
+//     console.log(i);
+// }
+
+// console.log("Series:");
+// for (var i = 2; i <= 20; i += 2) {
+//     console.log(i + "k");
+// }
+
+//q7
+
+// var A = ["cake", "apple pie", "cookie", "chips", "patties"];
+// var searchItem = prompt("Welcome to ABC Bakery. What do you want to order?").toLowerCase();
+// var found = false;
+
+// for (var i = 0; i < A.length; i++) {
+//     if (A[i] === searchItem) {
+//         found = true;
+//         alert(searchItem + " is available at index " + i + " in our bakery.");
+//         break;
+//     }
+// }
+// if (!found) {
+//     alert("We are sorry. " + searchItem + " is not available in our bakery.");
+// }
+
+//q8
+
+// var A = [24, 53, 78, 91, 12];
+// var largest = A[0];
+
+// for (var i = 1; i < A.length; i++) {
+//     if (A[i] > largest) {
+//         largest = A[i];
+//     }
+// }
+
+// console.log("The largest number is " + largest);
+
+//q9
+
+// var A = [24, 53, 78, 91, 12];
+// var smallest = A[0];
+// for (var i = 1; i < A.length; i++) {
+//     if (A[i] < smallest) {
+//         smallest = A[i];
+//     }
+// }
+// console.log("The smallest number is " + smallest);
+
+
+//q10
+
+// for (var i = 1; i <= 20; i++) {
+//     var multipleOf5 = i * 5;
+//     console.log(multipleOf5);
+// }
+
+// chapter 17-20 ends here array and loop---->
+ 
+ 
