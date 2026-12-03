@@ -1,14 +1,11 @@
 //chapter 21-25 String methods
 
-
 //question 1
 
 // var firstName = prompt("Enter your first name");
 // var lastName = prompt("Enter your last name");
 // var fullName = firstName + " " + lastName;
 // alert("Hello " + fullName);
-
-
 
 //question2
 
@@ -22,13 +19,11 @@
 // var index = word.indexOf("n");
 // alert("String: " + word + "\nIndex of 'n': " + index);
 
-
 //question4
 
 // var word = "Hello World";
 // var lastIndex = word.lastIndexOf("l");
 // alert("String: " + word + "\nLast index of 'l': " + lastIndex);
-
 
 //question5
 
@@ -43,7 +38,6 @@
 // var fullName = firstName.concat(" ", lastName);
 // alert("Hello " + fullName);
 
-
 //question7
 
 // var city = "Hyderabad";
@@ -55,7 +49,6 @@
 // var message = "Ali and Sami are best friends. They play cricket and football together.";
 // var replacedMessage = message.replace(/and/g, "&");
 // alert("Original message: " + message + "\nAfter replacement: " + replacedMessage);
-
 
 //question9
 
@@ -69,7 +62,6 @@
 // var upperCaseInput = userInput.toUpperCase();
 // alert("User input: " + userInput + "\nUpper case: " + upperCaseInput);
 
-
 //question11
 
 // var userInput = prompt("Enter a string:");
@@ -81,7 +73,6 @@
 // var num = 35.36;
 // var numString = num.toString().replace(".", "");
 // alert("Number: " + num + "\nResult: " + numString);
-
 
 //question13
 
@@ -132,16 +123,85 @@
 //     document.write(universityArray[i] + "<br>");
 // }
 
-
 //question17
 
 // var userInput = prompt("Enter a string:");
 // var lastChar = userInput.charAt(userInput.length - 1);
 // alert("User input: " + userInput + "\nLast character: " + lastChar);
 
-
 //question18
 
 // var text = "The quick brown fox jumps over the lazy dog";
 // var count = (text.match(/the/gi) || []).length;
 // alert("Text: " + text + "\nThere are " + count + " occurrences of the word 'the'.");
+
+//chapter 26-30 Number methods
+
+//q1
+
+// var num = parseFloat(prompt("Enter a positive floating point number:"));
+
+// var roundNum = Math.round(num);
+
+// var floorNum = Math.floor(num);
+
+// var ceilNum = Math.ceil(num);
+
+// alert("Number: " + num + "\nRound off value: " + roundNum + "\nFloor value: " + floorNum + "\nCeil value: " + ceilNum);
+
+
+// q2
+
+// var num = parseFloat(prompt("Enter a negative floating point number:"));
+
+// var roundNum = Math.round(num);
+// var floorNum = Math.floor(num);
+// var ceilNum = Math.ceil(num);
+// alert("Number: " + num + "\nRound off value: " + roundNum + "\nFloor value: " + floorNum + "\nCeil value: " + ceilNum);
+
+
+// q3
+
+// var num = parseFloat(prompt("Enter a number:"));
+// var absValue = Math.abs(num);
+// alert("The absolute value of " + num + " is " + absValue);
+
+
+// q4
+
+// var randomDice = Math.floor(Math.random() * 6) + 1;
+// alert("Random dice value: " + randomDice);
+
+
+// q5
+
+// var randomCoin = Math.floor(Math.random() * 2) + 1;
+// var coinSide = (randomCoin === 1) ? "Heads" : "Tails";
+// alert("Random coin value: " + coinSide);
+
+// q6
+
+// var randomNum = Math.floor(Math.random() * 100) + 1;
+// alert("Random number between 1 and 100: " + randomNum);
+
+// q7
+
+// var userWeight = prompt("Enter your weight in kilograms:");
+// var weight = parseFloat(userWeight);
+// if (!isNaN(weight)) {
+//     alert("The weight of user is " + weight + " kilograms");
+// } else {
+//     alert("Invalid weight input.");
+// }
+
+// q8
+
+// var secretNumber = Math.floor(Math.random() * 10) + 1;
+// var userGuess = parseInt(prompt("Guess the secret number between 1 and 10:"));
+// if (userGuess === secretNumber) {
+//     alert("Congratulations! You guessed the secret number: " + secretNumber);
+// } else {
+//     alert("Sorry, the secret number was: " + secretNumber);
+// }
+
+//chapter 26-30 Number methods ends here
