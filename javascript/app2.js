@@ -3,8 +3,11 @@
 //question 1
 
 // var firstName = prompt("Enter your first name");
+
 // var lastName = prompt("Enter your last name");
+
 // var fullName = firstName + " " + lastName;
+
 // alert("Hello " + fullName);
 
 //question2
@@ -372,3 +375,225 @@
 
 
 //chapter 31-34 Date methods ends here
+
+
+// chapter 35-38 Functions
+
+//q1
+
+// function displayCurrentDateTime() {
+//     var currentDate = new Date();
+//     alert("Current date and time: " + currentDate);
+// }
+// displayCurrentDateTime();
+
+
+//q2
+
+// function greetUser(firstName, lastName) {
+//     var fullName = firstName + " " + lastName;
+//     alert("Hello " + fullName);
+// }
+// var firstName = prompt("Enter your first name:");
+// var lastName = prompt("Enter your last name:");
+// greetUser(firstName, lastName);
+
+
+//q3
+
+// function addNumbers(num1, num2) {
+//     return num1 + num2;
+// }
+// var number1 = parseFloat(prompt("Enter the first number:"));
+// var number2 = parseFloat(prompt("Enter the second number:"));
+// var sum = addNumbers(number1, number2);
+// alert("The sum of " + number1 + " and " + number2 + " is: " + sum);
+
+//q4
+
+// function calculator(num1, num2, operator) {
+//     switch (operator) {
+//         case '+':
+//             return num1 + num2;
+//         case '-':
+//             return num1 - num2;
+//         case '*':
+//             return num1 * num2;
+//         case '/':
+//             return num1 / num2;
+//     }
+// }    
+
+// var number1 = parseFloat(prompt("Enter the first number:"));
+// var number2 = parseFloat(prompt("Enter the second number:"));
+// var operator = prompt("Enter the operator (+, -, *, /):");
+// var result = calculator(number1, number2, operator);
+// alert("The result of " + number1 + " " + operator + " " + number2 + " is: " + result);
+
+//q5
+
+// function squareNumber(num) {
+//     return num * num;
+// }
+
+
+// var number = parseFloat(prompt("Enter a number:"));
+// var squared = squareNumber(number);
+// alert("The square of " + number + " is: " + squared);
+
+//q6
+
+// function factorial(num) {
+
+//     if (num === 0 || num === 1) {
+//         return 1;
+//     } else {
+//         return num * factorial(num - 1);
+//     }
+// }
+
+// var number = parseInt(prompt("Enter a number:"));
+// var result = factorial(number);
+// alert("The factorial of " + number + " is: " + result);
+
+
+//q7
+
+// function displayCounting(start, end) {
+//     for (var i = start; i <= end; i++) {
+//         document.write(i + "<br>");
+//     }
+// }
+
+
+// var startNumber = parseInt(prompt("Enter the starting number:"));
+// var endNumber = parseInt(prompt("Enter the ending number:"));
+// displayCounting(startNumber, endNumber);
+
+//q8
+
+// function calculateHypotenuse(base, perpendicular) {
+//     function calculateSquare(num) {
+//         return num * num;
+//     }
+//     var hypotenuse = Math.sqrt(calculateSquare(base) + calculateSquare(perpendicular));
+//     return hypotenuse;
+// }
+
+// var base = parseFloat(prompt("Enter the base of the triangle:"));
+
+// var perpendicular = parseFloat(prompt("Enter the perpendicular of the triangle:"));
+
+// var hypotenuse = calculateHypotenuse(base, perpendicular);
+
+// alert("The hypotenuse of the triangle is: " + hypotenuse);
+
+//q9
+
+// function calculateArea(width, height) {
+//     return width * height;
+// }
+
+// var width = parseFloat(prompt("Enter the width of the rectangle:"));
+
+// var height = parseFloat(prompt("Enter the height of the rectangle:"));
+
+// var area = calculateArea(width, height);
+
+// alert("The area of the rectangle is: " + area);
+
+//q10
+
+// function isPalindrome(str) {
+//     var reversedStr = str.split("").reverse().join("");
+//     return str === reversedStr;
+// }
+
+
+// var userInput = prompt("Enter a string:");
+// var result = isPalindrome(userInput);
+
+// if (result) {
+//     alert(userInput + " is a palindrome.");
+// } else {
+//     alert(userInput + " is not a palindrome.");
+// }
+
+//q11
+
+// function capitalizeWords(str) {
+//     var words = str.split(" ");
+//     for (var i = 0; i < words.length; i++) {
+//         words[i] = words[i].charAt(0).toUpperCase() + words[i].slice(1).toLowerCase();
+//     }
+//     return words.join(" ");
+// }
+
+
+// var userInput = prompt("Enter a string:");
+// var capitalizedString = capitalizeWords(userInput);
+// alert("Capitalized string: " + capitalizedString);
+
+
+//q12
+
+// function findLongestWord(str) {
+
+//     var words = str.split(" ");
+//     var longestWord = "";
+//     for (var i = 0; i < words.length; i++) {
+
+//         if (words[i].length > longestWord.length) {
+//             longestWord = words[i];
+//         }
+//     }
+//     return longestWord;
+// }
+
+//  var userInput = prompt("Enter a string:");
+//  var longestWord = findLongestWord(userInput);
+//  alert("The longest word in the string is: " + longestWord);
+
+
+//q13
+
+// function countOccurrences(str, letter) {
+
+    // var count = 0;
+    // for (var i = 0; i < str.length; i++) {
+    //     if (str.charAt(i).toLowerCase() === letter.toLowerCase()) {
+
+    //         count++;
+    //     }
+    // }
+    // return count;
+
+
+// var userInput = prompt("Enter a string:");
+// var letterToCount = prompt("Enter a letter to count its occurrences:");
+// var occurrences = countOccurrences(userInput, letterToCount);
+// alert("The letter '" + letterToCount + "' occurs " + occurrences + " times in the string.");
+
+
+//q14
+
+// function calcCircumference(radius) {
+//     return 2 * Math.PI * radius;
+// }
+
+
+// function calcArea(radius) {
+//     return Math.PI * radius * radius;
+// }
+
+// var radius = parseFloat(prompt("Enter the radius of the circle:"));
+
+//  var circumference = calcCircumference(radius);
+
+//  var area = calcArea(radius);
+
+
+// alert("The circumference of the circle is: " + circumference.toFixed(2) + "\nThe area of the circle is: " + area.toFixed(2));
+
+
+//chapter 35-38 Functions ends here
