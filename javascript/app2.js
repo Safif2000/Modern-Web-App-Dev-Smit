@@ -384,7 +384,7 @@
 // function displayCurrentDateTime() {
 //     var currentDate = new Date();
 //     alert("Current date and time: " + currentDate);
-// }
+//   }
 // displayCurrentDateTime();
 
 
