@@ -1,4 +1,4 @@
-//chapter 21-25 String methods
+//--------------------------chapter 21-25 String methods----------------------
 
 //question 1
 
@@ -138,7 +138,10 @@
 // var count = (text.match(/the/gi) || []).length;
 // alert("Text: " + text + "\nThere are " + count + " occurrences of the word 'the'.");
 
-//chapter 26-30 Number methods
+
+
+
+//--------------------------chapter 26-30 Number methods----------------------
 
 //q1
 
@@ -203,11 +206,9 @@
 //     alert("Sorry, the secret number was: " + secretNumber);
 // }
 
-//chapter 26-30 Number methods ends here
+//--------------------------chapter 26-30 Number methods ends here----------------------
 
-
-
-//chapter 31-34 Date methods
+//--------------------------chapter 31-34 Date methods----------------------
 
 //q1
 
@@ -372,10 +373,7 @@
 
 // console.log("<p>Gross Amount Payable (after Due Date): <strong>" + grossAmountPayable.toFixed(2) + "</strong></p>");
 
-
-
-//chapter 31-34 Date methods ends here
-
+//--------------------------chapter 31-34 Date methods ends here----------------------
 
 // chapter 35-38 Functions
 
@@ -387,7 +385,6 @@
 //   }
 // displayCurrentDateTime();
 
-
 //q2
 
 // function greetUser(firstName, lastName) {
@@ -397,7 +394,6 @@
 // var firstName = prompt("Enter your first name:");
 // var lastName = prompt("Enter your last name:");
 // greetUser(firstName, lastName);
-
 
 //q3
 
@@ -412,30 +408,34 @@
 //q4
 
 // function calculator(num1, num2, operator) {
-//     switch (operator) {
-//         case '+':
-//             return num1 + num2;
-//         case '-':
-//             return num1 - num2;
-//         case '*':
-//             return num1 * num2;
-//         case '/':
-//             return num1 / num2;
-//     }
-// }    
 
-// var number1 = parseFloat(prompt("Enter the first number:"));
-// var number2 = parseFloat(prompt("Enter the second number:"));
-// var operator = prompt("Enter the operator (+, -, *, /):");
-// var result = calculator(number1, number2, operator);
-// alert("The result of " + number1 + " " + operator + " " + number2 + " is: " + result);
+//     if (operator === "+") {
+
+//         return num1 + num2;
+//     } else if (operator === "-") {
+//         return num1 - num2;
+//     } else if (operator === "*") {
+//         return num1 * num2;
+//     } else if (operator === "/") {
+//         return num1 / num2;
+//     } else {
+//         return "Invalid Operator";
+//     }
+// }
+
+// let number1 = +prompt("Pehla number likhein:");
+// let number2 = +prompt("Doosra number likhein:");
+// let sign = prompt("Operator likhein (+, -, *, /):");
+
+//  let result = calculator(number1, number2, sign);
+
+//  console.log("Result: " + result);
 
 //q5
 
 // function squareNumber(num) {
 //     return num * num;
 // }
-
 
 // var number = parseFloat(prompt("Enter a number:"));
 // var squared = squareNumber(number);
@@ -456,7 +456,6 @@
 // var result = factorial(number);
 // alert("The factorial of " + number + " is: " + result);
 
-
 //q7
 
 // function displayCounting(start, end) {
@@ -464,7 +463,6 @@
 //         document.write(i + "<br>");
 //     }
 // }
-
 
 // var startNumber = parseInt(prompt("Enter the starting number:"));
 // var endNumber = parseInt(prompt("Enter the ending number:"));
@@ -509,7 +507,6 @@
 //     return str === reversedStr;
 // }
 
-
 // var userInput = prompt("Enter a string:");
 // var result = isPalindrome(userInput);
 
@@ -529,11 +526,9 @@
 //     return words.join(" ");
 // }
 
-
 // var userInput = prompt("Enter a string:");
 // var capitalizedString = capitalizeWords(userInput);
 // alert("Capitalized string: " + capitalizedString);
-
 
 //q12
 
@@ -554,33 +549,29 @@
 //  var longestWord = findLongestWord(userInput);
 //  alert("The longest word in the string is: " + longestWord);
 
-
 //q13
 
 // function countOccurrences(str, letter) {
 
-    // var count = 0;
-    // for (var i = 0; i < str.length; i++) {
-    //     if (str.charAt(i).toLowerCase() === letter.toLowerCase()) {
+// var count = 0;
+// for (var i = 0; i < str.length; i++) {
+//     if (str.charAt(i).toLowerCase() === letter.toLowerCase()) {
 
-    //         count++;
-    //     }
-    // }
-    // return count;
-
+//         count++;
+//     }
+// }
+// return count;
 
 // var userInput = prompt("Enter a string:");
 // var letterToCount = prompt("Enter a letter to count its occurrences:");
 // var occurrences = countOccurrences(userInput, letterToCount);
 // alert("The letter '" + letterToCount + "' occurs " + occurrences + " times in the string.");
 
-
 //q14
 
 // function calcCircumference(radius) {
 //     return 2 * Math.PI * radius;
 // }
-
 
 // function calcArea(radius) {
 //     return Math.PI * radius * radius;
@@ -592,8 +583,6 @@
 
 //  var area = calcArea(radius);
 
-
 // alert("The circumference of the circle is: " + circumference.toFixed(2) + "\nThe area of the circle is: " + area.toFixed(2));
-
 
 //chapter 35-38 Functions ends here
