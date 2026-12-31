@@ -208,3 +208,39 @@
 //       denominations.fifties + " fifty notes, and " + denominations.tens + " ten notes.");
 
 //chapter 38-42 Functions, Switch, While, Do While ends here
+
+
+// chapter 43-48 Events
+
+//q1
+
+// function showAlert() {
+//     alert("Thank you for clicking the button!");
+// }
+
+//q2,3,4,5 is on index.html file
+
+
+
+// chapter 49-52 Events -->
+
+// q1
+
+// function showData() {
+//             var name = fullName.value;
+//             var mail = email.value;
+//             var pass = password.value;
+
+//             output.value = "Name: " + name + "\nEmail: " + mail + "\nPassword: " + pass;
+
+//             return false;
+//         }
+
+
+
+// q2
+// function readMore() {
+//     moreText.hidden = false;
+//     readBtn.hidden = true;
+// }
+
